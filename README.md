@@ -1,88 +1,19 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+# Mohammad Shaikh Ibrahim
 
-###
+Software engineer from Jenin, Palestine. I build responsive web applications with React and TypeScript, mobile interfaces with React Native, and Python APIs with FastAPI. At Alpha Omega Engineering, I work across mobile features, web dashboards, and API integration.
 
-<p align="left">My name is  Mohammad Shaikh Ibrahim, and I'm a Computer Systems Engineer specializing in Front End Development from Jenin, Palestine</p>
+[Portfolio](https://mohammad-shaikh-ibrahim.github.io/Portfolio/)
 
-###
+## Selected projects
 
-<h2 align="left">About me</h2>
+| Project | What you can explore |
+| --- | --- |
+| [SAKINAH](https://github.com/Mohammad-Shaikh-Ibrahim/SAKINAH) | A bilingual clinic workflow demo with appointment scheduling, fictional patient records and Arabic RTL layouts. [Open demo](https://mohammad-shaikh-ibrahim.github.io/SAKINAH/) |
+| [Task Manager](https://github.com/Mohammad-Shaikh-Ibrahim/TaskManger) | A local-first React and TypeScript task board with deadlines, priorities and progress tracking. [Open workspace](https://mohammad-shaikh-ibrahim.github.io/TaskManger/) |
+| [Smart Crib](https://github.com/Mohammad-Shaikh-Ibrahim/SeniorProject-Smart_Crib_For_Infants) | University capstone connecting camera, audio and temperature inputs to a caregiver notification prototype using Flask. |
 
-###
+## Background
 
-<p align="left">:mortar_board: Graduated from Arab American University - Palestine in 03-2025
-<br>
+I graduated in Computer Systems Engineering from Arab American University in March 2025. My frontend internships included Alpha Omega and ASAL Technology.
 
-:computer:  My Portfolio
-<br> 
-https://mohammad-shaikh-ibrahim.github.io/Portfolio/
-<br>
-  
-:computer:  I trained at at Alpha Omega in web development, especially front-end, 04/2025 - 07/2025
-<br> 
-https://github.com/Mohammad-Shaikh-Ibrahim/Alpha-Omega-Internship/tree/Projects-Tasks
-<br>
-
-:computer: I trained at ASAL Technology in web development, especially front-end, 07/2024 - 10/2024.
-<br>
-https://github.com/Mohammad-Shaikh-Ibrahim/ASAL-Internship/tree/Internship
-<br>
-  
-:books: I took several courses and participated in several trainings and competitions that you can find in this repository:
-<br>
-https://github.com/Mohammad-Shaikh-Ibrahim/My_Certificates
-</p>
-
-###
-
-<h2 align="left">I code with</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="40" alt="redux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" alt="jest logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="sass logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" height="40" alt="materialui logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="40" alt="trello logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-</div>
-
-###
-
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mohammad-Shaikh-Ibrahim&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Mohammad-Shaikh-Ibrahim&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
-
-###
-
-###
+[Alpha Omega internship projects](https://github.com/Mohammad-Shaikh-Ibrahim/Alpha-Omega-Internship/tree/Projects-Tasks) · [ASAL internship projects](https://github.com/Mohammad-Shaikh-Ibrahim/ASAL-Internship/tree/Internship) · [Courses and certificates](https://github.com/Mohammad-Shaikh-Ibrahim/My_Certificates)
