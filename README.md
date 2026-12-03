@@ -9,7 +9,7 @@ Software engineer from Jenin, Palestine. I build responsive web applications wit
 | Project | What you can explore |
 | --- | --- |
 | [SAKINAH](https://github.com/Mohammad-Shaikh-Ibrahim/SAKINAH) | A bilingual clinic workflow demo with appointment scheduling, fictional patient records and Arabic RTL layouts. [Open demo](https://mohammad-shaikh-ibrahim.github.io/SAKINAH/) |
-| [Task Manager](https://github.com/Mohammad-Shaikh-Ibrahim/TaskManger) | A local-first React and TypeScript task board with deadlines, priorities and progress tracking. [Open workspace](https://mohammad-shaikh-ibrahim.github.io/TaskManger/) |
+| [Khutwa Board](https://github.com/Mohammad-Shaikh-Ibrahim/KhutwaBoard) | A local-first React and TypeScript task board with accessible card movement, checklists and light/dark themes. [Open workspace](https://mohammad-shaikh-ibrahim.github.io/KhutwaBoard/) |
 | [Smart Crib](https://github.com/Mohammad-Shaikh-Ibrahim/SeniorProject-Smart_Crib_For_Infants) | University capstone connecting camera, audio and temperature inputs to a caregiver notification prototype using Flask. |
 
 ## Background
