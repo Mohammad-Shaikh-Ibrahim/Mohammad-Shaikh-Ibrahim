@@ -18,7 +18,7 @@ Follow a fictional patient through an appointment in an Arabic–English clinic 
 
 Plan work across boards, arrange tasks into sprints, and open a ticket to add a checklist or comment. The bilingual React and TypeScript app keeps workspace data in the browser.
 
-[Open the workspace](https://mohammad-shaikh-ibrahim.github.io/KhutwaBoard/) · [Read the source](https://github.com/Mohammad-Shaikh-Ibrahim/KhutwaBoard)
+[Open the workspace](https://mohammad-shaikh-ibrahim.github.io/Khutwa/) · [Read the source](https://github.com/Mohammad-Shaikh-Ibrahim/Khutwa)
 
 ### Smart Crib · Connected hardware capstone
 
