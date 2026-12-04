@@ -1,33 +1,29 @@
 # Mohammad Shaikh Ibrahim
 
-**Software engineer · Jenin, Palestine**
+**Software engineer at Alpha Omega Engineering · Jenin, Palestine**
 
-At Alpha Omega Engineering, I build dashboards in React and TypeScript and mobile features in React Native. I also work with Python and FastAPI to connect those interfaces to the data they need.
+I build React dashboards and React Native mobile features, and work with Python and FastAPI on the APIs behind them. I’m especially interested in what happens between screens: how a form becomes an appointment, how a ticket moves through a sprint, and how an interface reads in Arabic.
 
-[View my portfolio](https://mohammad-shaikh-ibrahim.github.io/Portfolio/) · [Download my CV (PDF)](https://mohammad-shaikh-ibrahim.github.io/Portfolio/Mohammad-Shaikh-Ibrahim-CV.pdf)
+[Explore my portfolio](https://mohammad-shaikh-ibrahim.github.io/Portfolio/) · [Download my CV (PDF)](https://mohammad-shaikh-ibrahim.github.io/Portfolio/Mohammad-Shaikh-Ibrahim-CV.pdf)
 
-![A clinic pulse, task steps and a cradle represent my three featured projects.](assets/project-line.svg)
+![A pulse, a set of steps and a cradle trace the three projects below.](assets/project-line.svg)
 
-### Sakinah · Clinic workflows
+## Three projects you can explore
 
-Open the appointment calendar, then switch to Arabic to see how the same schedule reads from right to left. All patient records in this clinic demo are fictional.
+**Sakinah — how does a clinic schedule read from right to left?**  
+Open the appointment calendar and switch to Arabic. Sakinah is a bilingual frontend demo built around fictional patient records.  
+[Open the clinic](https://mohammad-shaikh-ibrahim.github.io/SAKINAH/) · [Explore the implementation](https://github.com/Mohammad-Shaikh-Ibrahim/SAKINAH)
 
-[Open the clinic demo](https://mohammad-shaikh-ibrahim.github.io/SAKINAH/) · [Read the source](https://github.com/Mohammad-Shaikh-Ibrahim/SAKINAH)
+**Khutwa — what survives a page reload?**  
+Create a ticket, move it into progress and refresh. The board remembers the change on your device. I built this local-first planner in React and TypeScript with English and Arabic views for boards, sprints and calendars.  
+[Try the workspace](https://mohammad-shaikh-ibrahim.github.io/Khutwa/) · [Explore the implementation](https://github.com/Mohammad-Shaikh-Ibrahim/Khutwa)
 
-### Khutwa · A local-first task workspace
+**Smart Crib — from sensor input to a caregiver notification**  
+For my Computer Systems Engineering capstone, the prototype combined sensor inputs into a crib system using camera, sound and temperature inputs with a Flask backend. The repository includes Raspberry Pi code and the project report.  
+[Read the report and browse the prototype](https://github.com/Mohammad-Shaikh-Ibrahim/SeniorProject-Smart_Crib_For_Infants)
 
-Create a ticket, move it from Backlog to In progress, then reload the board. Your changes stay in your browser. The workspace also supports sprint planning in English and Arabic.
+## Engineering notebook
 
-[Open the workspace](https://mohammad-shaikh-ibrahim.github.io/Khutwa/) · [Read the source](https://github.com/Mohammad-Shaikh-Ibrahim/Khutwa)
-
-### Smart Crib · Connected hardware capstone
-
-My Computer Systems Engineering capstone used camera, audio and temperature inputs with a Flask backend to prototype caregiver notifications.
-
-[Explore the capstone repository](https://github.com/Mohammad-Shaikh-Ibrahim/SeniorProject-Smart_Crib_For_Infants)
-
----
-
-I graduated from Arab American University in March 2025. My earlier frontend internships were at Alpha Omega and ASAL Technology.
-
-[Alpha Omega internship](https://github.com/Mohammad-Shaikh-Ibrahim/Alpha-Omega-Internship/tree/Projects-Tasks) · [ASAL internship](https://github.com/Mohammad-Shaikh-Ibrahim/ASAL-Internship/tree/Internship) · [Courses and certificates](https://github.com/Mohammad-Shaikh-Ibrahim/My_Certificates)
+- **API requests** · Compare [three ways to fetch the same people data](https://github.com/Mohammad-Shaikh-Ibrahim/API-People-Task) in React.
+- **Component tests** · Read [Jest examples for a counter, header and posts view](https://github.com/Mohammad-Shaikh-Ibrahim/Jest-Test).
+- **Background** · I graduated from Arab American University in March 2025. Browse my [Alpha Omega internship exercises](https://github.com/Mohammad-Shaikh-Ibrahim/Alpha-Omega-Internship/tree/Projects-Tasks), [ASAL internship exercises](https://github.com/Mohammad-Shaikh-Ibrahim/ASAL-Internship/tree/Internship) and [course certificates](https://github.com/Mohammad-Shaikh-Ibrahim/My_Certificates).
