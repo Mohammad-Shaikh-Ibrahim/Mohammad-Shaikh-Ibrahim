@@ -19,7 +19,7 @@ Create a ticket, move it into progress and refresh. The board remembers the chan
 [Try the workspace](https://mohammad-shaikh-ibrahim.github.io/Khutwa/) · [Explore the implementation](https://github.com/Mohammad-Shaikh-Ibrahim/Khutwa)
 
 **Smart Crib — from sensor input to a caregiver notification**  
-For my Computer Systems Engineering capstone, the prototype combined sensor inputs into a crib system using camera, sound and temperature inputs with a Flask backend. The repository includes Raspberry Pi code and the project report.  
+My Computer Systems Engineering capstone used a Flask backend to connect camera, sound and temperature inputs with caregiver notifications. The repository includes Raspberry Pi code and the project report.  
 [Read the report and browse the prototype](https://github.com/Mohammad-Shaikh-Ibrahim/SeniorProject-Smart_Crib_For_Infants)
 
 ## Engineering notebook
