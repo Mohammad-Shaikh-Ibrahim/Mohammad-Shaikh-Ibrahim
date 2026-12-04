@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="76" viewBox="0 0 820 76" role="img" aria-label="Three project marks joined by a fine line">
+  <rect width="820" height="76" rx="12" fill="#193c32"/>
+  <path d="M24 38H796" stroke="#679985" stroke-width="2"/>
+  <g fill="#193c32" stroke="#dcebdc" stroke-width="2.5">
+    <circle cx="125" cy="38" r="22"/><circle cx="410" cy="38" r="22"/><circle cx="695" cy="38" r="22"/>
+  </g>
+  <g fill="none" stroke="#edf3dd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M113 38h8l3-8 4 16 3-8h7"/><path d="m398 43 6 4 6-10h7v-8"/><path d="M683 40q12 14 24 0m-23-2h22l-3-8h-16z"/>
+  </g>
+  <style>@media(prefers-reduced-motion:no-preference){.trace{animation:draw 1.2s ease-out both}@keyframes draw{from{stroke-dashoffset:220}to{stroke-dashoffset:0}}}</style>
+  <path class="trace" d="M153 38h224" stroke="#b8d8a9" stroke-width="2" stroke-dasharray="225"/>
+</svg>
